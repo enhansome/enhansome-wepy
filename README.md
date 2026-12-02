@@ -47,7 +47,7 @@
 
 ### WePY开源项目
 
-* [wxYuHanStore：基于wepy开发的商城(微店)微信小程序](https://github.com/dyq086/wxYuHanStore) ⭐ 3,383 | 🐛 15 | 🌐 JavaScript | 📅 2021-05-18
+* [wxYuHanStore：基于wepy开发的商城(微店)微信小程序](https://github.com/dyq086/wxYuHanStore) ⭐ 3,384 | 🐛 15 | 🌐 JavaScript | 📅 2021-05-18
 * [leshare-food-wepy：基于微信小程序的外卖店铺，采用wepy框架开发](https://github.com/coolhwm/leshare-food-wepy) ⭐ 848 | 🐛 26 | 🌐 JavaScript | 📅 2019-01-03
 * [leshare-seller-wepy：基于小程序的电商卖家端，采用wepy框架开发](https://github.com/coolhwm/leshare-seller-wepy) ⭐ 703 | 🐛 12 | 🌐 JavaScript | 📅 2018-08-01
 * [we川大：使用wepy框架开发的校园综合类小程序](https://github.com/mohuishou/scuplus-wechat) ⚠️ Archived
@@ -64,7 +64,7 @@
 * [shanbay-mina: 基于wepy框架的“扇贝阅读”微信小程序](https://github.com/yshkk/shanbay-mina) ⭐ 176 | 🐛 3 | 🌐 JavaScript | 📅 2017-12-24
 * [wepy-ufutx-library：友福图书馆(基于Thunf's bookmall, 持续开发共享)](https://github.com/glore/library) ⭐ 164 | 🐛 9 | 🌐 JavaScript | 📅 2023-07-20
 * [steedos: 华炎微站、微商城，含SAAS服务端](https://github.com/steedos/mini-vip) ⭐ 88 | 🐛 22 | 🌐 CSS | 📅 2019-08-27
-* [fashion-mall：服装购物商城，基于 wepy，有本地服务器可测试学习](https://github.com/weimingwill/fashion-mall) ⭐ 75 | 🐛 17 | 🌐 JavaScript | 📅 2023-07-18
+* [fashion-mall：服装购物商城，基于 wepy，有本地服务器可测试学习](https://github.com/weimingwill/fashion-mall) ⭐ 76 | 🐛 17 | 🌐 JavaScript | 📅 2023-07-18
 * [larabbs-weapp：使用 wepy 开发的论坛类小程序，对接 Laravel 开发的 REST 风格接口](https://github.com/summerblue/larabbs-weapp) ⭐ 64 | 🐛 1 | 🌐 CSS | 📅 2022-06-26
 * [newBadminton羽球自由赛: 基于wepy开发的羽毛球活动组织工具小程序](https://github.com/jasscia/newBadminton) ⭐ 58 | 🐛 4 | 🌐 CSS | 📅 2023-03-01
 * [sea-ai: 基于wepy和云开发的图像智能Ai小程序(接入百度AI平台)](https://github.com/lxljl/sea-ai) ⭐ 55 | 🐛 0 | 🌐 JavaScript | 📅 2020-05-25
@@ -238,4 +238,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._

@@ -52,7 +52,7 @@
                 "open_issues": 15,
                 "owner": "dyq086",
                 "repo": "wepy-mall",
-                "stars": 3383,
+                "stars": 3384,
                 "topics": [
                   "app",
                   "college",
@@ -479,7 +479,7 @@
                 "open_issues": 17,
                 "owner": "weimingwill",
                 "repo": "fashion-mall",
-                "stars": 75,
+                "stars": 76,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:44:03.787Z"
@@ -3348,7 +3348,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T03:15:29.050Z",
+    "last_updated": "2026-12-02T11:21:27.093Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome for wepy ! 微信小程序组件化开发框架wepy开发资源汇总",
